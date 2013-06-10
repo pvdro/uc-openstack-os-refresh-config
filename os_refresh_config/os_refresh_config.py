@@ -1,13 +1,13 @@
 #!/usr/bin/python
 # Copyright 2013 Hewlett-Packard Development Company, L.P.
 # All Rights Reserved.
-# 
+#
 # Licensed under the Apache License, Version 2.0 (the "License"); you may
 # not use this file except in compliance with the License. You may obtain
 # a copy of the License at
-# 
+#
 #     http://www.apache.org/licenses/LICENSE-2.0
-# 
+#
 # Unless required by applicable law or agreed to in writing, software
 # distributed under the License is distributed on an "AS IS" BASIS, WITHOUT
 # WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
@@ -39,8 +39,6 @@ def main(argv=sys.argv):
                         help='Print base dir and exit')
     parser.add_argument('--print-phases', default=False, action='store_true',
                         help='Print phases (tab separated) and exit')
-    parser.add_argument('--list', default=False, action='store_true',
-                        help='Just show what would be run')
     parser.add_argument('--log-level', default='INFO',
                         choices=['ERROR', 'WARN', 'CRITICAL', 'INFO', 'DEBUG'])
     options = parser.parse_args(argv[1:])
@@ -64,9 +62,7 @@ def main(argv=sys.argv):
         phase_dir = os.path.join(BASE_DIR, '%s.d' % phase)
         log.debug('Checking %s' % phase_dir)
         if os.path.exists(phase_dir):
-            args = ['run-parts', '-v']
-            if options.list:
-                args.append('--list')
+            args = ['dib-run-parts']
             args.append(phase_dir)
             try:
                 log.info('Starting phase %s' % phase)
