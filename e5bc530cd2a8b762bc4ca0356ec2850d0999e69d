@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAPX//r/g\u003d",
+        "filename": "os_refresh_config/os_refresh_config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 4190
+      },
+      "writtenOn": "2013-06-12T19:28:02Z",
+      "side": 1,
+      "message": "This can be fixed more readably as\n\n        logging.Formatter(\n            \u0027[%as....\u0027))",
+      "revId": "e5bc530cd2a8b762bc4ca0356ec2850d0999e69d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
