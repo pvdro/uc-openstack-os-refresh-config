@@ -1,0 +1,8 @@
+Verified+2: Jenkins
+Approved+1: lifeless <robertc@robertcollins.net>
+Code-Review+2: lifeless <robertc@robertcollins.net>
+Submitted-by: Jenkins
+Submitted-at: Sun, 18 Aug 2013 21:29:18 +0000
+Reviewed-on: https://review.openstack.org/42370
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
