@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAATn/+H7k\u003d",
+        "filename": "README.rst",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1247
+      },
+      "writtenOn": "2013-12-02T10:50:08Z",
+      "side": 1,
+      "message": "s/seperate/separate/",
+      "revId": "32c44b90275a4e6af479e712cd8d4d2a1d026eb5",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
