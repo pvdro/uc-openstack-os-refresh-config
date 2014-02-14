@@ -1,0 +1,9 @@
+Verified+2: Jenkins
+Approved+1: Chris Jones <cmsj@tenshu.net>
+Code-Review+2: Chris Jones <cmsj@tenshu.net>
+Code-Review+2: James Slagle <jslagle@redhat.com>
+Submitted-by: Jenkins
+Submitted-at: Fri, 14 Feb 2014 00:31:46 +0000
+Reviewed-on: https://review.openstack.org/71977
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
