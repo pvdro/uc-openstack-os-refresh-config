@@ -1,0 +1,10 @@
+Verified+2: Jenkins
+Approved+1: Derek Higgins <derekh@redhat.com>
+Code-Review+2: lifeless <robertc@robertcollins.net>
+Code-Review+1: Ben Nemec <openstack@nemebean.com>
+Code-Review+2: James Slagle <jslagle@redhat.com>
+Submitted-by: Jenkins
+Submitted-at: Fri, 21 Mar 2014 10:01:00 +0000
+Reviewed-on: https://review.openstack.org/75575
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
