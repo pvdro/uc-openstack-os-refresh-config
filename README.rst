@@ -26,6 +26,9 @@ applied and enabled on a machine. It will exit with an error if any
 phase has a problem. The scripts in each phase should not depend on
 each other having worked properly.
 
+Note: os-apply-config runs during Configure level 50, so if your script depends
+on files created by that, ensure you use level 51+.
+
 Note: Earlier versions of os-refresh-config ran migration before
 post-configure. This was an oversight in the initial design, as
 migrations are intended to be online migrations after the host is
