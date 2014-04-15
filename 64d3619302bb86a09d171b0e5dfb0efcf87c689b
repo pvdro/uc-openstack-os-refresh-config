@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAW3//UgY\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 8041
+      },
+      "writtenOn": "2014-04-15T11:42:59Z",
+      "side": 1,
+      "message": "Still typo lifeless pointed out in patch 1. :-)",
+      "revId": "64d3619302bb86a09d171b0e5dfb0efcf87c689b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
