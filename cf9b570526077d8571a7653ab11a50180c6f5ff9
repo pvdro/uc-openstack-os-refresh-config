@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAW3//UiI\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 8041
+      },
+      "writtenOn": "2014-04-15T11:38:34Z",
+      "side": 1,
+      "message": "I think we should use link to one particular state of git repo at its history, ie https://github.com/openstack/tripleo-image-elements/tree/87bf3eabb545702a91a58ef9061568ce21150100/elements/os-apply-config/os-refresh-config/configure.d , b/c tree/master is pointing to \"current\" state and in the future that particular dir tree can be changed or can be missing at all.",
+      "revId": "cf9b570526077d8571a7653ab11a50180c6f5ff9",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
