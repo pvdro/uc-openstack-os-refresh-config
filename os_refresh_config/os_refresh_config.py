@@ -22,8 +22,19 @@ import subprocess
 import sys
 import time
 
-BASE_DIR = os.environ.get('OS_REFRESH_CONFIG_BASE_DIR',
-                          '/opt/stack/os-config-refresh')
+OLD_BASE_DIR = '/opt/stack/os-config-refresh'
+DEFAULT_BASE_DIR = '/usr/libexec/os-config-refresh'
+BASE_DIR = os.environ.get('OS_REFRESH_CONFIG_BASE_DIR')
+if BASE_DIR is None:
+    # NOTE(bnemec): Prefer the new location, but still allow the old one.
+    if os.path.isdir(OLD_BASE_DIR) and not os.path.isdir(DEFAULT_BASE_DIR):
+        logging.warning('Base directory %s is deprecated.  The recommended '
+                        'base directory is %s',
+                        OLD_BASE_DIR, DEFAULT_BASE_DIR)
+        BASE_DIR = OLD_BASE_DIR
+    else:
+        BASE_DIR = DEFAULT_BASE_DIR
+
 PHASES = ['pre-configure',
           'configure',
           'post-configure',
