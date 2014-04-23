@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAXH//JOo\u003d",
+        "filename": "README.rst",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 6488
+      },
+      "writtenOn": "2014-04-23T18:00:02Z",
+      "side": 1,
+      "message": "This lacks context. In TripleO image elements, it runs at 50. But the tools themselves are intended to be independent. So I think we need to see mention of tripleo-image-elements or this is confusing and might even be off-putting to a user who wants to use os-refresh-config w/o tripleo.",
+      "revId": "2f1fed8450c4211da820656be1cf2bee1361d14b",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
