@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9ad9bd40_eb1d85bf",
+        "filename": "os_refresh_config/tests/test_os_refresh_config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7144
+      },
+      "writtenOn": "2014-05-06T14:45:06Z",
+      "side": 1,
+      "message": "i could see adding a test here with OS_REFRESH_CONFIG_BASE_DIR being set to make sure it trumps everything else",
+      "revId": "81783c2638cdd6913591bfdb243ecda40ae5904d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
