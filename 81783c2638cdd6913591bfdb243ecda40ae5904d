@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "9ad9bd40_ab6e1d2d",
+        "filename": "os_refresh_config/os_refresh_config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1926
+      },
+      "writtenOn": "2014-05-06T14:45:37Z",
+      "side": 1,
+      "message": "I\u0027m thinking we should use this oppertunity to set the default to /usr/libexec/os-refresh-config . Which would be more consistent with \u0027/usr/libexec/os-apply-config",
+      "revId": "81783c2638cdd6913591bfdb243ecda40ae5904d",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9ad9bd40_eb1d85bf",
         "filename": "os_refresh_config/tests/test_os_refresh_config.py",
         "patchSetId": 2
