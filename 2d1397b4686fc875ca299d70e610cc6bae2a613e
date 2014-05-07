@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9ad9bd40_6676f5a5",
+        "filename": "os_refresh_config/os_refresh_config.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 9712
+      },
+      "writtenOn": "2014-05-07T11:22:09Z",
+      "side": 1,
+      "message": "To avoid the extra indent, I\u0027d prefer to flip this if statement.\n\n    if base_dir is not None:\n        return base_dir\n    \n    .... get base_dir and return",
+      "revId": "2d1397b4686fc875ca299d70e610cc6bae2a613e",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
