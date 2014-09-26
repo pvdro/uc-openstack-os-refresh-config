@@ -1,0 +1,11 @@
+Verified+2: Jenkins
+Code-Review+2: Jon-Paul Sullivan (jp_at_hp) <jonpaul.sullivan@hp.com>
+Code-Review+2: Clint 'SpamapS' Byrum <clint@ubuntu.com>
+Code-Review+1: Ryan Brady <rbrady@redhat.com>
+Code-Review+2: Steve Kowalik <steven@wedontsleep.org>
+Workflow+1: Steve Kowalik <steven@wedontsleep.org>
+Submitted-by: Jenkins
+Submitted-at: Fri, 26 Sep 2014 11:30:42 +0000
+Reviewed-on: https://review.openstack.org/120645
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
