@@ -50,7 +50,7 @@ def default_base_dir():
 BASE_DIR = default_base_dir()
 
 PHASES = ['pre-configure',
-          'configure',
+          'configre',
           'post-configure',
           'migration']
 
