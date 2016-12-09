@@ -43,3 +43,5 @@ fully configured.
 
 For things which must happen while the service is quiesced, that should
 be done in the post-configure scripts which control the service state.
+
+DNM - YEEHAAAW
