@@ -18,6 +18,7 @@ import argparse
 import fcntl
 import logging
 import os
+import runpy
 import signal
 import subprocess
 import sys
@@ -27,6 +28,24 @@ import psutil
 
 OLD_BASE_DIR = '/opt/stack/os-config-refresh'
 DEFAULT_BASE_DIR = '/usr/libexec/os-refresh-config'
+
+
+# borrowed from pip:locations.py
+def running_under_virtualenv():
+    """Return True if we're running inside a virtualenv, False otherwise."""
+    if hasattr(sys, 'real_prefix'):
+        return True
+    elif sys.prefix != getattr(sys, "base_prefix", sys.prefix):
+        return True
+    return False
+
+
+def activate_venv():
+    if running_under_virtualenv():
+        activate_this = os.path.join(sys.prefix, "bin", "activate_this.py")
+        globs = runpy.run_path(activate_this, globals())
+        globals().update(globs)
+        del globs
 
 
 def default_base_dir():
@@ -79,6 +98,13 @@ def exit(lock, statuscode=0):
 
 
 def main(argv=sys.argv):
+    # If we are run as /path/to/virtualenv/os-refresh-config then the
+    # virtualenv bin/ directory isn't in the path, and dib-run-parts
+    # is not found.  This is the equivalent of running from a shell
+    # that has done "source /path/to/virtualenv/bin/activate" and sets
+    # correct $PATH.
+    activate_venv()
+
     parser = argparse.ArgumentParser(
         description="""Runs through all of the phases to ensure
         configuration is applied and enabled on a machine. Will exit with
