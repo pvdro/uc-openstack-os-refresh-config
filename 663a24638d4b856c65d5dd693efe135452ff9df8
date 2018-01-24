@@ -1,0 +1,10 @@
+Code-Review+2: Emilien Macchi <emilien@redhat.com>
+Code-Review+1: Harry Rybacki <hrybacki@redhat.com>
+Code-Review+2: wes hayutin <weshayutin@gmail.com>
+Workflow+1: Emilien Macchi <emilien@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Wed, 24 Jan 2018 09:07:05 +0000
+Reviewed-on: https://review.openstack.org/536509
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
