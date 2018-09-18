@@ -1,0 +1,8 @@
+Code-Review+2: Alex Schultz <aschultz@redhat.com>
+Workflow+1: Alex Schultz <aschultz@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Tue, 18 Sep 2018 21:42:48 +0000
+Reviewed-on: https://review.openstack.org/597813
+Project: openstack/os-refresh-config
+Branch: refs/heads/stable/pike
