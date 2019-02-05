@@ -1,0 +1,8 @@
+Code-Review+2: James Slagle <jslagle@redhat.com>
+Workflow+1: James Slagle <jslagle@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Tue, 05 Feb 2019 00:54:39 +0000
+Reviewed-on: https://review.openstack.org/622408
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
