@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ffb9cba7_80ae2de5",
+        "filename": "tox.ini",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2019-04-24T03:26:10Z",
+      "side": 1,
+      "message": "these are not correct link and return 404.",
+      "range": {
+        "startLine": 9,
+        "startChar": 37,
+        "endLine": 9,
+        "endChar": 107
+      },
+      "revId": "a83f2addb9b1f11cd5becf47b45cd9c955ae724a",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543",
+      "unresolved": false
+    }
+  ]
+}
