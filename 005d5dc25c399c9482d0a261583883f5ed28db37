@@ -1,0 +1,9 @@
+Code-Review+2: Emilien Macchi <emilien@redhat.com>
+Workflow+1: Emilien Macchi <emilien@redhat.com>
+Code-Review+1: Jean-Pierre REN <renzp@awcloud.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Thu, 23 May 2019 04:57:06 +0000
+Reviewed-on: https://review.opendev.org/653757
+Project: openstack/os-refresh-config
+Branch: refs/heads/stable/stein
