@@ -1,0 +1,13 @@
+Code-Review+2: James Slagle <jslagle@redhat.com>
+Code-Review+1: zhulingjie <easyzlj@gmail.com>
+Code-Review+1: jacky06 <zhang.min@99cloud.net>
+Code-Review+1: gugug <gu.jin@99cloud.net>
+Code-Review+1: huang liujie <huang.liujie@99cloud.net>
+Code-Review+2: Emilien Macchi <emilien@redhat.com>
+Workflow+1: Emilien Macchi <emilien@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Wed, 12 Jun 2019 03:08:17 +0000
+Reviewed-on: https://review.opendev.org/655060
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
