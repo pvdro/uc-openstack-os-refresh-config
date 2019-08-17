@@ -1,0 +1,13 @@
+Code-Review+2: Emilien Macchi <emilien@redhat.com>
+Code-Review+1: 98k <18552437190@163.com>
+Code-Review+1: Francesco Pantano <fpantano@redhat.com>
+Code-Review+1: pengyuesheng <pengyuesheng@gohighsec.com>
+Code-Review+1: Vieri <15050873171@163.com>
+Code-Review+1: Filippo Inzaghi <zhao.daqing@99cloud.net>
+Workflow+1: Alex Schultz <aschultz@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Sat, 17 Aug 2019 00:02:01 +0000
+Reviewed-on: https://review.opendev.org/670649
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
