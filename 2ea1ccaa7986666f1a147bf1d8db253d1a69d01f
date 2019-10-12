@@ -1,0 +1,10 @@
+Code-Review+2: Emilien Macchi <emilien@redhat.com>
+Code-Review+1: 98k <18552437190@163.com>
+Code-Review+2: Alex Schultz <aschultz@redhat.com>
+Workflow+1: Alex Schultz <aschultz@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Sat, 12 Oct 2019 04:41:08 +0000
+Reviewed-on: https://review.opendev.org/687794
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
