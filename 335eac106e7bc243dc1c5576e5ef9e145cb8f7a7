@@ -1,0 +1,9 @@
+Code-Review+2: Shnaidman Sagi (Sergey) <sshnaidm@redhat.com>
+Code-Review+2: Marios Andreou <marios@redhat.com>
+Workflow+1: Marios Andreou <marios@redhat.com>
+Verified+2: Zuul
+Submitted-by: Zuul
+Submitted-at: Wed, 03 Mar 2021 06:30:24 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/os-refresh-config/+/777624
+Project: openstack/os-refresh-config
+Branch: refs/heads/stable/rocky
