@@ -1,0 +1,8 @@
+Code-Review+2: Takashi Kajinami <kajinamit@oss.nttdata.com>
+Verified+2: Zuul
+Workflow+1: Takashi Kajinami <kajinamit@oss.nttdata.com>
+Submitted-by: Zuul
+Submitted-at: Mon, 27 Nov 2023 16:08:48 +0000
+Reviewed-on: https://review.opendev.org/c/openstack/os-refresh-config/+/901948
+Project: openstack/os-refresh-config
+Branch: refs/heads/master
