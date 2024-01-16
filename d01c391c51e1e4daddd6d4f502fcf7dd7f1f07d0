@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dda06783_72ec59db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8556
+      },
+      "writtenOn": "2024-01-16T19:03:55Z",
+      "side": 1,
+      "message": "thanks, 6.1.0 is latest hacking version.",
+      "revId": "d01c391c51e1e4daddd6d4f502fcf7dd7f1f07d0",
+      "serverId": "4a232e18-c5a9-48ee-94c0-e04e7cca6543"
+    }
+  ]
+}
